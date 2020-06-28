@@ -12,4 +12,4 @@ A good site for inspiration is littlebigdetails.com
 ## Example
 Sanne also showed an example of what he was working on. It's a carrousel that spins with different items in it. It works with CSS perspective and is pretty fun to watch.
 https://codepen.io/shooft/pen/zYGppvK
-![](https://gyazo.com/559fe3d39c345b332b2ab9db2634a4a6)
+![](https://github.com/kylebot0/weekly-nerd-1920/blob/master/559fe3d39c345b332b2ab9db2634a4a6.png)
