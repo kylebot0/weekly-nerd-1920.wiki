@@ -5,5 +5,5 @@
 
 ## Onderzoek
 - [How to API](https://github.com/kylebot0/weekly-nerd-1920/wiki/How-to-API)
-- [Sanne 't Hooft](https://github.com/kylebot0/weekly-nerd-1920/wiki/Sanne-'t-hooft)
-- [Sanne 't Hooft](https://github.com/kylebot0/weekly-nerd-1920/wiki/Sanne-'t-hooft)
+- [ES 2020](https://github.com/kylebot0/weekly-nerd-1920/wiki/ES-2020)
+- [Optimizing images](https://github.com/kylebot0/weekly-nerd-1920/wiki/Sanne-'t-hooft)
