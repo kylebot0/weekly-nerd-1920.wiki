@@ -34,6 +34,7 @@ Clone the repository and change the directory
 When we first started the workshop, each team were assigned a task. Mine was making the filter functions work. Problem was, that no one in my team had ever worked with the tech stack of Funda. Besides that, they also used Vue, which we neither knew aswell. But eventually we assigned certain task to team members to figure things out. 4 people were assigned to research Vue, and how the logic works. Well that went terrible and we had to ask a few other classmates to explain it to us.
 
 ### Vue
+The code we started with was pretty blank, and we didn't know how to figure things out. We eventually figured the lifecycle of Vue and things started to work.
 ```vue
 <template>
   <form class="house-value-form">
