@@ -94,7 +94,7 @@ Medium uses a blurred out picture when opening the site, then you get the higher
 ![](https://github.com/kylebot0/weekly-nerd-1920/blob/master/medium.gif)
 
 ## WebP format
-WebP image format is developed by Google and is an image format specifically optimized for the web. According to the canIUse data, current browser support for WebP image format is at around 80% which is great. Luckily, implementing a fallback to standard jpg image with img element inside picture element is easy.
+WebP image format is developed by Google and is an image format specifically optimized for the web. While using caniuse.com, atleast 80% of all browsers support this format. Although this is not fit for all browser, it can massively decrease the size. Besides that you can also use a fallback to a standar image, by setting the image as the last attribute. 
 ```html
 <picture>
   <source type="image/webp" srcset="image.webp" />
