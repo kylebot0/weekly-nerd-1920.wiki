@@ -92,3 +92,14 @@ Basically, having a progressive image means that a low-quality image will be sho
 #### Another great example is medium.com"
 Medium uses a blurred out picture when opening the site, then you get the higher resolution picture. This is also a great alternative.
 ![](https://github.com/kylebot0/weekly-nerd-1920/blob/master/medium.gif)
+
+## WebP format
+WebP image format is developed by Google and is an image format specifically optimized for the web. According to the canIUse data, current browser support for WebP image format is at around 80% which is great. Luckily, implementing a fallback to standard jpg image with img element inside picture element is easy.
+```html
+<picture>
+  <source type="image/webp" srcset="image.webp" />
+  <source srcset="image.jpg" />
+  <img src="image.jpg" alt="Sample image" />
+</picture>
+```
+Although there are numerous online file format converters that can convert images to WebP format, CDN services can easily perform format conversion server-side.
