@@ -83,3 +83,8 @@ export default {
   }
 </style>
 ```
+
+### Conclusion
+Everyone was able to compose a bit of code, but sadly we weren't able to move the application to Git. I think it would have helped if anyone on the team had more knowledge of Vue. Then we could've gotten much furthur and were able to deliver something. 
+
+Despite all this, we worked hard and consulted well. It's interesting to see how things work in practice and behind the scenes of Funda. The tech stack is very different from what im used to, but nonetheless fun to work with.
