@@ -13,6 +13,7 @@ The current web is inspired by modernism, where function is above form. Therefor
 You can see this with logos, for example. Many companies used to use graceful letters, and now they have often become simple letters. The book was written by Jan Tschichold: De Neue Typographie. The information could be transferred quickly and easily by making effective use of different letter weights and sizes.
 
 ### Grid
+![](https://i0.wp.com/www.cssscript.com/wp-content/uploads/2018/06/60-Columns-CSS-Grid-System-60gs.css-min.png?fit=651%2C448&ssl=1)
 Hidde is talking about playing css grid, which is the only way to really know grid. CSS has always been used to map out our web pages, but this has never been done very well. First, we used tables, then floats, positioning and inline-block, but all of these methods were basically hacks and left out a lot of important functionality (for example, vertical centering). Flexbox helped but it's designed for simpler one-dimensional layouts, not complex two-dimensional layouts (Flexbox and Grid actually work together very well). Grid is the very first CSS module explicitly designed to solve layout problems that we've all been playing around for as long as we've been making the web.
 
 But why use grid?
