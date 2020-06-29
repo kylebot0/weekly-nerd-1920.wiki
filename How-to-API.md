@@ -11,7 +11,15 @@ When you type www.facebook.com into your browser, a request is sent to your Face
 
 ## How to setup an API
 
-For 
+For this small tutorial i'm gonna be using express as a route handler. All you have to do is setup an express server and you're good to go.
+To install express simply type in your CLI:
+
+```
+npm i express
+```
+
+#### Setting up the server
+
 
 
 
