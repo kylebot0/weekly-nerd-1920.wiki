@@ -103,3 +103,17 @@ WebP image format is developed by Google and is an image format specifically opt
 </picture>
 ```
 Although there are numerous online file format converters that can convert images to WebP format, CDN services can easily perform format conversion server-side.
+
+
+## Conclusion
+The web is littered with images with incorrect ratios, pages that take way too long to load. And you can easily fix this with these simple hacks. In my opinion you should always try to compress your images, because there are so many users out there that don't have great internet. Besides only compressing your images, think about other ways to load in images, like medium.com with blurring images, or lazy loading images. 
+
+
+## Sources
+- https://developers.google.com/speed/webp
+- https://www.geeksforgeeks.org/what-is-lazy-loading/
+- www.medium.com
+- https://trinity.one/insights/seo/progressive-images/
+- https://github.com/itgalaxy/imagemin-webpack
+- https://webpack.js.org/
+- https://www.foregroundweb.com/image-size/
