@@ -117,3 +117,4 @@ The web is littered with images with incorrect ratios, pages that take way too l
 - https://github.com/itgalaxy/imagemin-webpack
 - https://webpack.js.org/
 - https://www.foregroundweb.com/image-size/
+- https://tinypng.com/ 
