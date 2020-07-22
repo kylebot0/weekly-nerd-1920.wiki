@@ -106,7 +106,7 @@ Although there are numerous online file format converters that can convert image
 
 
 ## Conclusion
-The web is littered with images with incorrect ratios, pages that take way too long to load. And you can easily fix this with these simple hacks. In my opinion you should always try to compress your images, because there are so many users out there that don't have great internet. Besides only compressing your images, think about other ways to load in images, like medium.com with blurring images, or lazy loading images. 
+The web is littered with images with incorrect ratios, pages that take way too long to load. And you can easily fix this with these simple hacks. In my opinion you should always try to compress your images, because there are so many users out there that don't have great internet. Besides only compressing your images, think about other ways to load in images, like medium.com with blurring images, or lazy loading images. Together we can make the web a place that loads in faster!
 
 
 ## Sources
