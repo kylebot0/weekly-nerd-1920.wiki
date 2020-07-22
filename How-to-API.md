@@ -70,7 +70,7 @@ axios.get('https://ghibliapi.herokuapp.com/films')
   });
 ```
 #### Response
-After you've made a call, you often receive a Header with a response code and the data. To understand if your call was succesful, you can check the response code. The most common code, and the one that we're looking for is a 200 (OK). It indicates that we have succesfully gotten the data.
+After you've made a call, you often receive a Header with a response code and the data. To understand if your call was succesful, you can check the response code. The most common code, and the one that we're looking for is a 200 (OK). It indicates that we have succesfully gotten the data. Tada you now have made connection with a third-party API.
 | Code               | What does it mean?                                                                             |
 |--------------------|------------------------------------------------------------------------------------------------|
 | 1xx: Informational | Communicates transfer protocol-level information.                                              |
@@ -130,6 +130,7 @@ async function fetchData() {
 ```
 
 ## Conclusion
+APIs are quite elaborate and can be quite tricky to use. We have 2 kinds of APIs, the browser API or the third-party API. Most of us are already known with third-party APIs, but don't really know what's going on. I hope you got to understand more about how APIs work, and how to use them. Although there is so much more to learn about them.   
 
 ## Sources
 - https://zellwk.com/blog/crud-express-mongodb/
@@ -138,3 +139,4 @@ async function fetchData() {
 - https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction
 - https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Third_party_APIs
 - https://www.taniarascia.com/how-to-connect-to-an-api-with-javascript/
+- https://restfulapi.net/http-status-codes/
