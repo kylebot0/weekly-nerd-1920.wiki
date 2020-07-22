@@ -59,5 +59,9 @@ async function fetchData() {
 }
 ```
 
+## Conclusion
 
-
+## Sources
+- https://zellwk.com/blog/crud-express-mongodb/
+- https://expressjs.com/
+- https://github.com/kylebot0/express-boilerplate
